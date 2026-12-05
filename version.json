@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/junaydsaeed-ship-it/logoff/releases/download/v1.0.1/LogOff-1.0.1.zip",
-  "sha256": "c8875a8ba3dd21d330d59697ed27542db606a0d44069a9cd9648efbdc60d9eea",
-  "notes": "Cleaner install, and safer update testing."
+  "version": "1.0.2",
+  "url": "https://github.com/junaydsaeed-ship-it/logoff/releases/download/v1.0.2/LogOff-1.0.2.zip",
+  "sha256": "947a235816aaf0dc4e419f2367622d0f09a81803dd8f3d30d912b001ef98ee30",
+  "notes": "Finds new versions faster."
 }
