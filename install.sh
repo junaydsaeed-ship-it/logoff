@@ -16,7 +16,7 @@ main() {
   [ "$major" -ge 14 ] || fail "Log Off needs macOS 14 (Sonoma) or newer. This Mac has $(sw_vers -productVersion)."
 
   local tmp; tmp="$(mktemp -d)"
-  trap 'rm -rf "$tmp"' EXIT
+  trap "rm -rf '$tmp'" EXIT
 
   curl -fsSL "$FEED" -o "$tmp/version.json" || fail "Couldn't reach the download page. Are you online?"
   local ver url sha
