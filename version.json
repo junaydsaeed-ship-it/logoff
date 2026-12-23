@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/junaydsaeed-ship-it/logoff/releases/download/v1.0.3/LogOff-1.0.3.zip",
-  "sha256": "1f4b8a52bc775443138d475de59494b15b05a9ba246c52f5bb77226d5afd5922",
-  "notes": "Fixes the emergency unlock box not taking any typing after your Mac locks itself during bedtime."
+  "version": "1.0.4",
+  "url": "https://github.com/junaydsaeed-ship-it/logoff/releases/download/v1.0.4/LogOff-1.0.4.zip",
+  "sha256": "1f3194ff32a4a22b57ae7145646b8bbd4132454a1b28aa29224e78428f7f461b",
+  "notes": "New Lock now button in Settings. You can also change your wake time after an emergency unlock."
 }
