@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/junaydsaeed-ship-it/logoff/releases/download/v1.0.2/LogOff-1.0.2.zip",
-  "sha256": "947a235816aaf0dc4e419f2367622d0f09a81803dd8f3d30d912b001ef98ee30",
-  "notes": "Finds new versions faster."
+  "version": "1.0.3",
+  "url": "https://github.com/junaydsaeed-ship-it/logoff/releases/download/v1.0.3/LogOff-1.0.3.zip",
+  "sha256": "1f4b8a52bc775443138d475de59494b15b05a9ba246c52f5bb77226d5afd5922",
+  "notes": "Fixes the emergency unlock box not taking any typing after your Mac locks itself during bedtime."
 }
